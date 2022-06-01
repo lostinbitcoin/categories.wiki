@@ -13,15 +13,83 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 サイトの趣旨に沿ったものかを確認させていただきたく、Issueにてコンテンツをご共有ください。
 
 #### 1-2. コンテンツの利用許諾の取得
-ご自身の著作ではない場合、必要に応じて、著作権者から利用許諾を得てください。</br>
+ご自身の著作ではない場合、必要に応じて、著作権者から利用許諾を得てください。
+
 1で掲載可と判断後、許諾申請書のテンプレートをお送りするので、ご活用ください。申請代行も可能です。Issueにてご相談ください。
 
 ### 2. コンテンツを作成
 
 #### 2-1. テンプレート
-以下「新規コンテンツ作成用テンプレート」をコピーしてお使いください。</br>
-テンプレートにインストラクションを付記していますが、ご不明な点があれば、Issue にてご質問ください。</br>
+以下「新規コンテンツ作成用テンプレート」をコピーしてお使いください。
+
 作成したコンテンツは、Markdownファイルとして保存してください。
+
+ご不明な点があれば、Issue にてご質問ください。
+
+
+```
+---
+title: タイトル <!--- タイトルを入力 --->
+taxonomy:
+    category:<!--- wikiの「2-2. カテゴリ & サブカテゴリの一覧」から該当するものを選び、slugを入力（複数選択可） --->
+        - bitcoin
+        - hope
+    post_tag:<!--- wikiの「2-3. タグの一覧」から該当するものを選び、slugを入力（複数選択可） --->
+        - beginner
+        - humanrights
+        - politics
+---
+
+<!--- 以下、<style> から </script> までは変更しないでください --->
+<style>
+img[alt*="Category"], 
+img[alt*="Tag"], 
+img[alt*="Time"] {
+    width:30px;
+    height:30px;
+    object-fit: cover;
+}
+p {
+    color: #3d362d;
+}
+p img {
+    text-align:center;
+}
+a {
+    color: #ff9f1c;
+}
+a:hover {
+    color: #2ec4b6;
+}
+</style>
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script language="JavaScript">
+$(document).ready( function () {
+   $("a[href^='http']:not([href*='" + location.hostname + "'])").attr('target', '_blank');
+})
+</script>
+
+### サブタイトル <!--- サブタイトルを入力 --->
+
+|  ![Category](/_images/category.png)  |  <!--- 選択したカテゴリslugに対応する名称を入力 --->  |  ![Tag](/_images/tag.png)  |  <!--- 選択したタグslugに対応する名称を入力 --->  | ![Time](/_images/timer.png)  |  <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+
+<!--- 以下の例のように、オリジナルコンテンツの説明（著作権者、公開日時、公開媒体など）、邦訳文や日本語字幕を作成した場合は訳者、検証者を斜体で記載 --->
+*本動画は2019年6月にサンフランシスコで開催された Bitcoin 2019 カンファレンスにおける [Edward Snowden](https://twitter.com/Snowden) 氏と [BTC Inc](https://b.tc/) CEO [David Bailey](https://twitter.com/DavidFBailey) 氏の対談を  [@akipponn](https://twitter.com/akipponn) さんが翻訳、[@TerukoNeriki](https://twitter.com/TerukoNeriki) が一部加筆修正したものです。*
+
+<!--- コンテンツの意図や要約文（省略可） --->
+「隠すような、やましいことはしてないからプライバシーなんて要らない」と言うのは、「言いたいことがないから言論の自由なんて要らない」と言っているようなもの。プライバシーはあなたが思っている以上に大切なものです。
+
+<!--- 日本語字幕付き動画の場合は以下を挿入 --->
+**字幕 CC をクリックして有効化すると日本語字幕が表示されます。**
+
+<!--- 動画の埋め込み法: YouTubeの場合、「共有」→「埋め込む」を選択してコピーしたリンクで、以下の <center></center>の間のリンクを置き換え --->
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/vmRmeBG7ZMI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+
+<!--- 画像の表示法: 画像を /_images/ にアップロード後、alt属性と相対パスを入力 --->
+![草コインという​​大疫病 <!--- alt属性 --->](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)
+```
 
 #### 2-2. カテゴリ & サブカテゴリの一覧
 
