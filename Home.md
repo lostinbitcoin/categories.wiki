@@ -44,7 +44,7 @@ taxonomy:
         - politics
 ---
 
-<!--- 以下、<style> から </script> までは変更しないでください --->
+<!--- 以下、<style> から サブタイトル直前の </script> までは変更しないでください --->
 <style>
 img[alt*="Category"], 
 img[alt*="Tag"], 
@@ -79,7 +79,7 @@ $(document).ready( function () {
 |  ![Category](/_images/category.png)  |  <!--- 選択したカテゴリslugに対応する名称を入力 --->  |  ![Tag](/_images/tag.png)  |  <!--- 選択したタグslugに対応する名称を入力 --->  | ![Time](/_images/timer.png)  |  <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 
-<!--- 以下の例のように、オリジナルコンテンツの説明（著作権者、公開日時、公開媒体など）、邦訳文や日本語字幕を作成した場合は訳者、検証者を斜体で記載 --->
+<!--- 以下の例のように、オリジナルコンテンツの説明（著作権者、公開日時、公開媒体など）、邦訳文や日本語字幕を作成した場合は訳者、検証者を *斜体* で記載 --->
 *本動画は2019年6月にサンフランシスコで開催された Bitcoin 2019 カンファレンスにおける [Edward Snowden](https://twitter.com/Snowden) 氏と [BTC Inc](https://b.tc/) CEO [David Bailey](https://twitter.com/DavidFBailey) 氏の対談を  [@akipponn](https://twitter.com/akipponn) さんが翻訳、[@TerukoNeriki](https://twitter.com/TerukoNeriki) が一部加筆修正したものです。*
 
 <!--- コンテンツの意図や要約文（省略可） --->
@@ -93,6 +93,9 @@ $(document).ready( function () {
 
 <!--- 画像の表示法: 画像を /_images/ にアップロード後、alt属性と相対パスを入力 --->
 ![草コインという​​大疫病 <!--- alt属性 --->](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)
+
+<!--- Tweetの埋め込み法: Tweetの右上にある「•••」→「ツイートを埋め込む」を選択してコピーしたリンクを貼り付けて、末尾の<script>タグを削除 --->
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Powering the Web3 revolution with <a href="https://twitter.com/Ledger?ref_src=twsrc%5Etfw">@Ledger</a>. Discover the <a href="https://twitter.com/hashtag/FendiXLedger?src=hash&amp;ref_src=twsrc%5Etfw">#FendiXLedger</a> collection, unveiled on the <a href="https://twitter.com/hashtag/FendiFW22?src=hash&amp;ref_src=twsrc%5Etfw">#FendiFW22</a> men’s runway. <a href="https://t.co/BfvZGQvROs">pic.twitter.com/BfvZGQvROs</a></p>&mdash; Fendi (@Fendi) <a href="https://twitter.com/Fendi/status/1482426260676567041?ref_src=twsrc%5Etfw">January 15, 2022</a></blockquote>
 
 ### 著作権等について <!--- A、Bのうち該当する利用規約を残し、他方を削除 --->
 [利用規約 A](https://lostinbitcoin.jp/copyright/#uaa) <!--- クリエイター（邦訳コンテンツはオリジナルコンテンツのクリエイター）に利用許可を得ている場合 --->
