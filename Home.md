@@ -94,6 +94,9 @@ $(document).ready( function () {
 <!--- 画像の表示法: 画像を /_images/ にアップロード後、alt属性と相対パスを入力 --->
 ![草コインという​​大疫病 <!--- alt属性 --->](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)
 
+<!--- 画像やチャートのキャプション表示法 --->
+<figcaption>キャプション</figcaption>
+
 <!--- Tweetの埋め込み法: Tweetの右上にある「•••」→「ツイートを埋め込む」を選択してコピーしたリンクを貼り付けて、末尾の<script>タグを削除 --->
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Powering the Web3 revolution with <a href="https://twitter.com/Ledger?ref_src=twsrc%5Etfw">@Ledger</a>. Discover the <a href="https://twitter.com/hashtag/FendiXLedger?src=hash&amp;ref_src=twsrc%5Etfw">#FendiXLedger</a> collection, unveiled on the <a href="https://twitter.com/hashtag/FendiFW22?src=hash&amp;ref_src=twsrc%5Etfw">#FendiFW22</a> men’s runway. <a href="https://t.co/BfvZGQvROs">pic.twitter.com/BfvZGQvROs</a></p>&mdash; Fendi (@Fendi) <a href="https://twitter.com/Fendi/status/1482426260676567041?ref_src=twsrc%5Etfw">January 15, 2022</a></blockquote>
 
