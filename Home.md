@@ -79,6 +79,9 @@ $(document).ready( function () {
 |  ![Category](/_images/category.png)  |  <!--- 選択したカテゴリslugに対応する名称を入力 ---> |  ![Tag](/_images/tag.png)  |  <!--- 選択したタグslugに対応する名称を入力 --->  | ![Time](/_images/timer.png)  |  <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 
+|  ![Category](/_images/category.png)  | <!--- 選択したカテゴリslugに対応する名称を入力 ---> |  ![Tag](/_images/tag.png)  | <!--- 選択したタグslugに対応する名称を入力 ---> | ![Time](/_images/timer.png)  | <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
+| ---- | ---- | ---- | ---- | ---- | ---- |
+
 <!--- 以下の例のように、オリジナルコンテンツの説明（著作権者、公開日時、公開媒体など）、邦訳文や日本語字幕を作成した場合は訳者、検証者を *斜体* で記載 --->
 *本動画は2019年6月にサンフランシスコで開催された Bitcoin 2019 カンファレンスにおける [Edward Snowden](https://twitter.com/Snowden) 氏と [BTC Inc](https://b.tc/) CEO [David Bailey](https://twitter.com/DavidFBailey) 氏の対談を  [@akipponn](https://twitter.com/akipponn) さんが翻訳、[@TerukoNeriki](https://twitter.com/TerukoNeriki) が一部加筆修正したものです。*
 
