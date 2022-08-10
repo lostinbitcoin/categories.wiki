@@ -31,7 +31,9 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 コンテンツに挿入する画像ファイル名は、コンテンツのファイル名_数字（コンテンツ中の表示順序）にして下さい。
 
 例）
+
 "The Bullish Case for Bitcoin"の1枚目の画像 -> ファイル名 the_bullish_case_for_bitcoin_1
+
 "The Bullish Case for Bitcoin"の2枚目の画像 -> ファイル名 the_bullish_case_for_bitcoin_2
 
 ご不明な点があれば、Issue にてご質問ください。
