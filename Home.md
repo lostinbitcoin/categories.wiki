@@ -68,9 +68,9 @@ taxonomy:
 <center><iframe width="560" height="315" src="https://www.youtube.com/embed/vmRmeBG7ZMI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></center>
 
 <!--- 画像の表示法: 画像を /_images/ にアップロード後、alt属性と相対パスを入力 --->
-\[![](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)\]
+[![](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)]
 <!--- 画像にリンク先がある場合はalt属性を入力、そうでない場合はalt属性を空欄にする --->
-\[![Newsletters - Bitcoin Optech <!--- alt属性 --->](/_images/bitcoin_optech_newsletters.png)\](https://bitcoinops.org/ja/newsletters/)
+[![Newsletters - Bitcoin Optech <!--- alt属性 --->](/_images/bitcoin_optech_newsletters.png)](https://bitcoinops.org/ja/newsletters/)
 
 <!--- 画像やチャートのキャプション表示法 --->
 <figcaption>キャプション</figcaption>
