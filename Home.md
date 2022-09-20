@@ -50,37 +50,7 @@ taxonomy:
         - politics
 ---
 
-<!--- 以下、<style> から サブタイトル直前の </script> までは変更しないでください --->
-<style>
-img[alt*="Category"], 
-img[alt*="Tag"], 
-img[alt*="Time"] {
-    width:30px;
-    height:30px;
-    object-fit: cover;
-}
-p {
-    color: #3d362d;
-}
-p img {
-    text-align:center;
-}
-a {
-    color: #ff9f1c;
-}
-a:hover {
-    color: #2ec4b6;
-}
-</style>
-
-<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-<script language="JavaScript">
-$(document).ready( function () {
-   $("a[href^='http']:not([href*='" + location.hostname + "'])").attr('target', '_blank');
-})
-</script>
-
-### サブタイトル <!--- サブタイトルを入力 --->
+## サブタイトル <!--- サブタイトルを入力 --->
 
 |  ![Category](/_images/category.png)  | <!--- 選択したカテゴリslugに対応する名称を入力 ---> |  ![Tag](/_images/tag.png)  | <!--- 選択したタグslugに対応する名称を入力 ---> | ![Time](/_images/timer.png)  | <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
 | ---- | ---- | ---- | ---- | ---- | ---- |
@@ -95,10 +65,12 @@ $(document).ready( function () {
 **字幕 CC をクリックして有効化すると日本語字幕が表示されます。**
 
 <!--- 動画の埋め込み法: YouTubeの場合、「共有」→「埋め込む」を選択してコピーしたリンクで、以下の <center></center>の間のリンクを置き換え --->
-<center><iframe width="560" height="315" src="https://www.youtube.com/embed/vmRmeBG7ZMI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></center>
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/vmRmeBG7ZMI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></center>
 
 <!--- 画像の表示法: 画像を /_images/ にアップロード後、alt属性と相対パスを入力 --->
-![草コインという​​大疫病 <!--- alt属性 --->](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)
+\[![](/_images/the_great_plague_of_shitconery_1.webp <!--- 相対パス --->)\]
+<!--- 画像にリンク先がある場合はalt属性を入力、そうでない場合はalt属性を空欄にする --->
+\[![Newsletters - Bitcoin Optech <!--- alt属性 --->](/_images/bitcoin_optech_newsletters.png)\](https://bitcoinops.org/ja/newsletters/)
 
 <!--- 画像やチャートのキャプション表示法 --->
 <figcaption>キャプション</figcaption>
@@ -122,7 +94,7 @@ $(document).ready( function () {
 | bitcoin | ビットコイン | environment | ビットコインとエネルギー・環境問題 | 
 | bitcoin | ビットコイン | crypto | ビットコイン ≠ クリプト |
 | bitcoin | ビットコイン | blockchain | ブロックチェーンはバズワード |
-| bitcoin | ビットコイン | fud |   | ビットコインよくある誤解 |
+| bitcoin | ビットコイン | fud | ビットコインよくある誤解 |
 | lightning | ライトニング | |   | 
 | how-to | ハウツー |  |   | 
 | how-to | ハウツー | exchange | ビットコインの入手方法 | 
