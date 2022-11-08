@@ -136,10 +136,11 @@ https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
 
 ### 2-2. 報酬の受け取り
 Pull Requestがマージされたら、報酬をお支払いします。<br>
-ライトニングアドレス宛にお送りしますので、lnurl対応のウォレットをご用意ください。
+Lightning Addressにお送りしますので、lnurl対応のウォレットをご用意ください。
 
 > Wallet of Satoshiはlnurlに対応しています。<br>
-> 受信をタップすると、Lightning, Bitcoin, Lightning Addressの3つのタブが表示されるので、Lightning Addressをタップしてください。上部に表示されるメールアドレスのような 123abc@walletofsatoshi.com がライトニングアドレスです。
+> 受信をタップすると、Lightning, Bitcoin, Lightning Addressの3つのタブが表示されるので、Lightning Addressをタップしてください。<br>
+> 上部に表示されるメールアドレスのような 123abc@walletofsatoshi.com がライトニングアドレスです。
 
-ライトニングアドレスをGitHubのプロファイルに掲載いただければ、マージ後に送金します。<br>
+Lightning AddressをGitHubのプロファイルに掲載いただければ、マージ後に送金します。<br>
 掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
