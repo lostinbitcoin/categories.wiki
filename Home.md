@@ -139,8 +139,8 @@ Pull Requestがマージされたら、報酬をお支払いします。<br>
 Lightning Addressにお送りしますので、lnurl対応のウォレットをご用意ください。
 
 > Wallet of Satoshiはlnurlに対応しています。<br>
-> 受信をタップすると、Lightning, Bitcoin, Lightning Addressの3つのタブが表示されるので、Lightning Addressをタップしてください。<br>
-> 上部に表示されるメールアドレスのような 123abc@walletofsatoshi.com がライトニングアドレスです。
+> 受信をタップすると、Lightning、Bitcoin、Lightning Addressの3つのタブが表示されます。<br>
+> Lightning Addressタブをタップすると表示されるメールアドレスのような 123abc@walletofsatoshi.com がLightning Addressです。
 
 Lightning AddressをGitHubのプロファイルに掲載いただければ、マージ後に送金します。<br>
 掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
