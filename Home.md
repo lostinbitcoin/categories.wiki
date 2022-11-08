@@ -118,3 +118,27 @@ taxonomy:
 作成したMarkdownファイルをPull Requestとして投稿してください。
 
 ## 2. 用語集の用語説明の提案手順
+### 2-1. 用語の選択
+用語集トップページに掲載されている用語の中から選択してください。
+
+https://lostinbitcoin.jp/glossary/glossary-index/
+
+* リンクが_貼られている_用語 
+* > 日本語説明文が既にあるので、置換あるいは一部変更をご提案ください。
+* リンクが_貼られていない_用語
+* > 日本語説明文がまだないので、説明文をご提案ください。
+
+### 2-2. 提案方法
+選択した用語が記載されているMarkdownファイルに変更を加えてPull Requestをお送りください。
+Markdownファイルは以下にあります。
+
+https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
+
+### 2-2. 報酬の受け取り
+Pull Requestがマージされたら、報酬をお支払いします。
+lnurl対応のウォレットをご用意いただき、ライトニングアドレス宛にお送りします。
+ライトニングアドレスをGitHubのプロファイルに掲載いただければ、マージ後に送金します。
+掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
+
+Wallet of Satoshiはlnurlに対応しています。
+受信をタップすると、Lightning, Bitcoin, Lightning Addressの3つのタブが表示されるので、Lightning Addressをタップしてください。上部に表示されるメールアドレスのような 123abc@walletofsatoshi.com がライトニングアドレスです。
