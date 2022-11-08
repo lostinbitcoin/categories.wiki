@@ -123,13 +123,12 @@ taxonomy:
 
 https://lostinbitcoin.jp/glossary/glossary-index/
 
-* リンクが_貼られている_用語 
-* > 日本語説明文が既にあるので、置換あるいは一部変更をご提案ください。
-* リンクが_貼られていない_用語
-* > 日本語説明文がまだないので、説明文をご提案ください。
+* リンクが貼られている用語 -> 日本語説明文が既にあるので、置換あるいは一部変更をご提案ください。
+* リンクが貼られていない用語 -> 日本語説明文がまだないので、説明文をご提案ください。
 
 ### 2-2. 提案方法
 選択した用語が記載されているMarkdownファイルに変更を加えてPull Requestをお送りください。
+
 Markdownファイルは以下にあります。
 
 https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
@@ -137,6 +136,7 @@ https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
 ### 2-2. 報酬の受け取り
 Pull Requestがマージされたら、報酬をお支払いします。
 lnurl対応のウォレットをご用意いただき、ライトニングアドレス宛にお送りします。
+
 ライトニングアドレスをGitHubのプロファイルに掲載いただければ、マージ後に送金します。
 掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
 
