@@ -129,21 +129,17 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 * リンクが貼られていない用語 -> 日本語説明文がまだないので、説明文をご提案ください。
 
 ### 2-2. 提案方法
-選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。
-
+選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br>
 Markdownファイルは以下にあります。
 
 https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
 
 ### 2-2. 報酬の受け取り
-Pull Requestがマージされたら、報酬をお支払いします。
-
+Pull Requestがマージされたら、報酬をお支払いします。<br>
 ライトニングアドレス宛にお送りしますので、lnurl対応のウォレットをご用意ください。
 
 > Wallet of Satoshiはlnurlに対応しています。
-
 > 受信をタップすると、Lightning, Bitcoin, Lightning Addressの3つのタブが表示されるので、Lightning Addressをタップしてください。上部に表示されるメールアドレスのような 123abc@walletofsatoshi.com がライトニングアドレスです。
 
-ライトニングアドレスをGitHubのプロファイルに掲載いただければ、マージ後に送金します。
-
+ライトニングアドレスをGitHubのプロファイルに掲載いただければ、マージ後に送金します。<br>
 掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
