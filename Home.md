@@ -129,7 +129,7 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 * リンクが貼られていない用語 -> 日本語説明文がまだないので、説明文をご提案ください。
 
 ### 2-2. 提案方法
-選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br>
+選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。同じファイルに記載の複数用語を変更される際は、1用語につき1 Pull Requestをお送りいただきたくお願いします。<br>
 Markdownファイルは以下にあります。
 
 https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
