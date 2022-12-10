@@ -130,6 +130,8 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 
 ### 2-2. 提案方法
 選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。同じファイルに記載の複数用語を変更される際は、1用語につき1 Pull Requestをお送りいただきたくお願いします。<br>
+整合性を保つため、邦訳済みの用語をご参照いただき、なるべく同じ用語を使っていただきたくお願いします。<br>
+例：miningはマイニング（x 採掘）、transaction feeは送金手数料（x 取引手数料）<br>
 Markdownファイルは以下にあります。
 
 https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
