@@ -117,6 +117,9 @@ taxonomy:
 ### 1-3. コンテンツをアップロード
 作成したMarkdownファイルをPull Requestとして投稿してください。
 
+（*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）
+
+
 ***
 
 ## 2. 用語集の用語説明の提案手順
@@ -129,8 +132,11 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 * リンクが貼られていない用語 -> 日本語説明文がまだないので、説明文をご提案ください。
 
 ### 2-2. 提案方法
+
+（*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）
+
 選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br>同じファイルに記載の**複数用語を変更される際は、1用語につき1 Pull Request**をお送りいただきたくお願いします。<br><br>
-整合性を保つため、邦訳済みの用語をご参照いただき、なるべく同じ用語を使っていただきたくお願いします。<br>
+整合性、一貫性を保つため、[用語集](https://lostinbitcoin.jp/glossary/glossary-index/)をご参照いただき、なるべく同じ用語を使っていただきたくお願いします。<br>
 例：miningはマイニング（x 採掘）、transaction feeは送金手数料（x 取引手数料）<br><br>
 Markdownファイルは以下にあります。
 
