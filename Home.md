@@ -23,44 +23,29 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 以下「新規コンテンツ作成用テンプレート」をコピーしてお使いください。<br>
 作成したコンテンツは、Markdownファイルとして保存してください。
 
-##### ファイル名
-小文字の半角英数字と _（アンダーバー）のみ使用可です。英語の記事/動画の日本語訳コンテンツの場合は、オリジナルコンテンツのタイトルをファイル名にお使いください。
-
+#### 注意点
+1. ファイル名<br>
+小文字の半角英数字と _（アンダーバー）のみ使用可です。<br>
+英語の記事/動画の日本語訳コンテンツの場合は、オリジナルコンテンツのタイトルをファイル名にお使いください。<br>
 例）オリジナルコンテンツのタイトル "The Bullish Case for Bitcoin" -> ファイル名 the_bullish_case_for_bitcoin
 
-##### コンテンツに挿入する画像ファイル名
-コンテンツのファイル名_数字（コンテンツ中の表示順序）にして下さい。
-
+2. コンテンツに挿入する画像ファイル名<br>
+コンテンツのファイル名_数字（コンテンツ中の表示順序）にして下さい。<br>
 例）<br>
 "The Bullish Case for Bitcoin"の1枚目の画像 -> ファイル名 the_bullish_case_for_bitcoin_1<br>
 "The Bullish Case for Bitcoin"の2枚目の画像 -> ファイル名 the_bullish_case_for_bitcoin_2<br>
 
-##### ハイパーリンク挿入時の注意
+3. ハイパーリンク挿入<br>
+lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合、リンク先URLは<br>
+https://lostinbitcoin.jp/　 ではなく 　http://lostinbitcoin.jp.testrs.jp/staging/<br>
+_（lostinbitcoin.jp　の後に　.testrs.jp/staging　を挿入）_<br>
+例）用語集のウォレットへのリンクを挿入 -> ```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)```
 
-lostinbitcoin.jp外部へのリンクを挿入する場合
-
-```[ハイパーリンクとして表示する文字列](リンク先URL)```
-
-例） ```[フルグル合同会社](https://fulgur.jp/)```
-
-lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合
-
-リンク先URLは<br>
-https://lostinbitcoin.jp/　ではなく　http://lostinbitcoin.jp.testrs.jp/staging/
-
-lostinbitcoin.jp　の後に　.testrs.jp/staging　を挿入
-
-例）用語集のウォレットへのリンクを挿入
-
-```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)```
-
-
-
-
+<br><br>
 ご不明な点があれば、Issue にてご質問ください。
 
-
-新規コンテンツ作成用テンプレート
+<br><br>
+**新規コンテンツ作成用テンプレート**
 
 ```
 ---
