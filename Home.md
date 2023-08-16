@@ -69,6 +69,7 @@ taxonomy:
 
 <!--- ハイパーリンクを挿入：lostinbitcoin.jp外部へのリンク --->
 [ハイパーリンクとして表示する文字列](リンク先URL)
+[フルグル合同会社](https://fulgur.jp/)
 
 <!--- ハイパーリンクを挿入：lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンク --->
 [ハイパーリンクとして表示する文字列](http://lostinbitcoin.jp.testrs.jp/staging/)
