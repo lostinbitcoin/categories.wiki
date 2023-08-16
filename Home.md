@@ -37,20 +37,20 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 
 ##### ハイパーリンク挿入時の注意
 
-[ハイパーリンクとして表示する文字列](リンク先URL)
+```[ハイパーリンクとして表示する文字列](リンク先URL)```
 
 例） ```[フルグル合同会社](https://fulgur.jp/)```
 
 lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合
 
 リンク先URLは<br>
-https://lostinbitcoin.jp/　ではなく　http://lostinbitcoin.jp.testrs.jp/staging/
+https://lostinbitcoin.jp/　ではなく　http://lostinbitcoin.jp**.testrs.jp/staging**/
 
-lostinbitcoin.jpの後に.testrs.jp/stagingを挿入
+lostinbitcoin.jpの後に**.testrs.jp/staging**を挿入
 
 例）用語集のウォレットへのリンクを挿入
 
-[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)
+```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)```
 
 
 
