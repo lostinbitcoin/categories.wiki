@@ -46,9 +46,9 @@ lostinbitcoin.jp外部へのリンクを挿入する場合
 lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合
 
 リンク先URLは<br>
-```https://lostinbitcoin.jp/```　ではなく　```http://lostinbitcoin.jp.testrs.jp/staging/```
+https://lostinbitcoin.jp/　ではなく　http://lostinbitcoin.jp.testrs.jp/staging/
 
-```lostinbitcoin.jp```の後に```**.testrs.jp/staging**```を挿入
+lostinbitcoin.jp　の後に　.testrs.jp/staging　を挿入
 
 例）用語集のウォレットへのリンクを挿入
 
@@ -56,8 +56,11 @@ lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿�
 
 
 
+
 ご不明な点があれば、Issue にてご質問ください。
 
+
+新規コンテンツ作成用テンプレート
 
 ```
 ---
