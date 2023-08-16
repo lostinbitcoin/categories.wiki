@@ -39,7 +39,8 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合、リンク先URLは<br>
 https://lostinbitcoin.jp/　 ではなく 　http://lostinbitcoin.jp.testrs.jp/staging/<br>
 （ _lostinbitcoin.jp と / の間に .testrs.jp/staging を挿入_ ）<br>
-例）用語集のウォレットへのリンクを挿入 -> ```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)```
+例）用語集のウォレットへのリンクを挿入<br>
+ ```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/glossary-a/#wallet)```
 
 <br><br>
 ご不明な点があれば、Issue にてご質問ください。
