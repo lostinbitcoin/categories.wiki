@@ -66,8 +66,9 @@ taxonomy:
 <!--- Zap Me ボタンの設置 --->
 <!--- data-npub="～" の値をコンテンツクリエイターのnostr pubkeyに置き換えてください --->
 <!--- data-relays="～" の箇所は削除しないでください --->
+<!--- <a href="https://twitter.com/TerukoNeriki">@TerukoNeriki</a> の箇所はコンテンツクリエイターのX（旧Twitter）のURLとユーザー名に置き換えてください --->
 <!--- コンテンツクリエイターが複数いる場合は、1人につき1行を追加してください --->
-<button class="zap-button" data-npub="npub19x0h8jm3mnwzhv4tpq62zta05er0qlyge73m0pwsp7h666khkd9qev2ree" data-relays="wss://relay.damus.io,wss://relay.snort.social,wss://nostr.wine,wss://relay.nostr.band">Zap Me ⚡</button>
+<div><button class="zap-button" data-npub="npub19x0h8jm3mnwzhv4tpq62zta05er0qlyge73m0pwsp7h666khkd9qev2ree" data-relays="wss://relay.damus.io,wss://relay.snort.social,wss://nostr.wine,wss://relay.nostr.band">Zap Me ⚡</button><a href="https://twitter.com/TerukoNeriki">@TerukoNeriki</a></div>
 
 |  ![Category](/_images/category.png)  | <!--- 選択したカテゴリslugに対応する名称を入力 ---> |  ![Tag](/_images/tag.png)  | <!--- 選択したタグslugに対応する名称を入力 ---> | ![Time](/_images/timer.png)  | <!--- コンテンツ消費にかかる時間を入力（記事は700文字/分で計算、動画は再生時間） --->分  |
 | ---- | ---- | ---- | ---- | ---- | ---- |
