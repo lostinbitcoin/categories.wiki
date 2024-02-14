@@ -153,12 +153,15 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 
 （*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）
 
-選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br>同じファイルに記載の**複数用語を変更される際は、1用語につき1 Pull Request**をお送りいただきたくお願いします。<br><br>
+選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br><br>
 整合性、一貫性を保つため、[用語集](https://lostinbitcoin.jp/glossary/glossary-index/)をご参照いただき、なるべく同じ用語を使っていただきたくお願いします。<br>
 例：miningはマイニング（x 採掘）、transaction feeは送金手数料（x 取引手数料）<br><br>
 Markdownファイルは以下にあります。
 
 https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
+
+※英数頭文字(0-9, a, b, ..., z)のディレクトリ内のMarkdownファイルを編集してください。<br>
+glossary-number.md, glossary-a.md ～ glossary-wa.md のファイルは今後廃止しますので編集しないでください。
 
 ### 2-2. 報酬の受け取り
 Pull Requestがマージされたら、報酬をお支払いします。<br>
