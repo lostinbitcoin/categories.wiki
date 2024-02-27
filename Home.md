@@ -146,8 +146,8 @@ taxonomy:
 
 https://lostinbitcoin.jp/glossary/glossary-index/
 
-* リンクが貼られている用語 -> 日本語説明文が既にあるので、置換あるいは一部変更をご提案ください。
-* リンクが貼られていない用語 -> 日本語説明文がまだないので、説明文をご提案ください。
+* オレンジで表記の用語 -> 日本語説明文が既にあるので、置換あるいは一部変更をご提案ください。
+* 黒で表記の用語 -> 日本語説明文がまだないので、説明文をご提案ください。
 
 ### 2-2. 提案方法
 
@@ -165,14 +165,19 @@ glossary-number.md, glossary-a.md ～ glossary-wa.md のファイルは今後廃
 
 ### 2-2. 報酬の受け取り
 Pull Requestがマージされたら、報酬をお支払いします。<br>
-Lightning Addressにお送りしますので、lnurl対応のウォレットをご用意ください。
 
-> Wallet of Satoshiはlnurlに対応しています。<br>
+受け取り方法<br>
+1) Zap<br>
+NostrでZapをお使いの方は、npubをGitHubのプロファイルあるいはPRリクエストのコメントに含めてください。マージ後、該当用語のページにZapボタンを設置して公開した後にZapします。<br><br>
+
+2) Lightning Address<br>
+Lightning AddressをGitHubのプロファイルあるいはPRリクエストのコメントに含めていただければ、マージ後に送金します。<br>
+
+Lightning Addressをお持ちでない方は、Wallet of Satoshiで取得いただくのが簡単です。<br>
+> Wallet of SatoshiでLightning Addressを確認する方法<br>
 > 受信をタップすると、Lightning、Bitcoin、Lightning Addressの3つのタブが表示されます。<br>
 > Lightning Addressタブをタップすると表示されるメールアドレスのような 123abc@walletofsatoshi.com がLightning Addressです。
-
-Lightning AddressをGitHubのプロファイルに掲載いただければ、マージ後に送金します。<br>
-掲載されていない場合は、マージ前にPull Requestのコメントでお聞きします。
+<br><br>
 
 ### 2-3. コントリビュータに追加
 Pull Requestがマージされた方は、トップページ下部のコントリビュータに追加させていただきたく、TwitterプロファイルのリンクをGitHubのプロファイルに掲載していただくか、PRのコメントからお知らせください。<br>
