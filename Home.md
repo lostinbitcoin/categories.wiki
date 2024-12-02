@@ -152,6 +152,7 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 ### 2-2. 提案方法
 
 （*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）
+※GitHubのブランチ名は英数字にしてください。日本語の場合、予期せぬエラーが発生します。
 
 選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br><br>
 整合性、一貫性を保つため、[用語集](https://lostinbitcoin.jp/glossary/glossary-index/)をご参照いただき、なるべく同じ用語を使っていただきたくお願いします。<br>
@@ -163,7 +164,7 @@ https://github.com/lostinbitcoin/categories/tree/master/categories/glossary
 ※英数頭文字(0-9, a, b, ..., z)のディレクトリ内のMarkdownファイルを編集してください。<br>
 glossary-number.md, glossary-a.md ～ glossary-wa.md のファイルは今後廃止しますので編集しないでください。
 
-### 2-2. 報酬の受け取り
+### 2-3. 報酬の受け取り
 Pull Requestがマージされたら、報酬をお支払いします。<br>
 
 受け取り方法<br>
@@ -186,6 +187,6 @@ Lightning Addressをお持ちでない方は、Wallet of Satoshiで取得いた�
 > Lightning Addressタブをタップすると表示されるメールアドレスのような 123abc@walletofsatoshi.com がLightning Addressです。
 <br><br>
 
-### 2-3. コントリビュータに追加
+### 2-4. コントリビュータに追加
 Pull Requestがマージされた方は、トップページ下部のコントリビュータに追加させていただきたく、TwitterプロファイルのリンクをGitHubのプロファイルに掲載していただくか、PRのコメントからお知らせください。<br>
 コントリビュータとしての追加を希望されない場合は不要です。
