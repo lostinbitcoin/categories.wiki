@@ -151,7 +151,7 @@ https://lostinbitcoin.jp/glossary/glossary-index/
 
 ### 2-2. 提案方法
 
-（*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）
+（*GitHubの使い方やPull Requestの投稿方法は[こちら](https://lostinbitcoin.jp/other/pr-how-to/)をご参照ください。*）<br>
 ※GitHubのブランチ名は英数字にしてください。日本語の場合、予期せぬエラーが発生します。
 
 選択した用語が記載されているMarkdownファイルに変更を加え、Pull Requestをお送りください。<br><br>
