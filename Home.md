@@ -37,10 +37,10 @@ _**ご自身がビットコイナーになる契機となったもの、ご家�
 
 3. ハイパーリンク挿入<br>
 lostinbitcoin.jp内部（用語集や他コンテンツ）へのリンクを挿入する場合、リンク先URLは<br>
-https://lostinbitcoin.jp/　 ではなく 　http://lostinbitcoin.jp.testrs.jp/staging/<br>
-（ _lostinbitcoin.jp と / の間に .testrs.jp/staging を挿入_ ）<br>
+https://lostinbitcoin.jp/　 ではなく 　https://lostinbitcoin.sakuraweb.com/<br>
+（ _lostinbitcoin.jp の jp を sakuraweb.com に置換_ ）<br>
 例）用語集のウォレットへのリンクを挿入<br>
- ```[ウォレット](http://lostinbitcoin.jp.testrs.jp/staging/glossary/wallet/)```
+ ```[ウォレット](https://lostinbitcoin.sakuraweb.com/glossary/wallet/)```
 
 <br><br>
 ご不明な点があれば、Issue にてご質問ください。
@@ -97,8 +97,8 @@ taxonomy:
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Powering the Web3 revolution with <a href="https://twitter.com/Ledger?ref_src=twsrc%5Etfw">@Ledger</a>. Discover the <a href="https://twitter.com/hashtag/FendiXLedger?src=hash&amp;ref_src=twsrc%5Etfw">#FendiXLedger</a> collection, unveiled on the <a href="https://twitter.com/hashtag/FendiFW22?src=hash&amp;ref_src=twsrc%5Etfw">#FendiFW22</a> men’s runway. <a href="https://t.co/BfvZGQvROs">pic.twitter.com/BfvZGQvROs</a></p>&mdash; Fendi (@Fendi) <a href="https://twitter.com/Fendi/status/1482426260676567041?ref_src=twsrc%5Etfw">January 15, 2022</a></blockquote>
 
 ### 著作権等について <!--- A、Bのうち該当する利用規約を残し、他方を削除 --->
-[利用規約 A](http://lostinbitcoin.jp.testrs.jp/staging/copyright/#uaa) <!--- クリエイター（邦訳コンテンツはオリジナルコンテンツのクリエイター）に利用許可を得ている場合 --->
-[利用規約 B](http://lostinbitcoin.jp.testrs.jp/staging/copyright/#uab) <!--- クリエイター（邦訳コンテンツはオリジナルコンテンツのクリエイター）に利用許可を得ていない場合 --->
+[利用規約 A](https://lostinbitcoin.sakuraweb.com/copyright/#uaa) <!--- クリエイター（邦訳コンテンツはオリジナルコンテンツのクリエイター）に利用許可を得ている場合 --->
+[利用規約 B](https://lostinbitcoin.sakuraweb.com/copyright/#uab) <!--- クリエイター（邦訳コンテンツはオリジナルコンテンツのクリエイター）に利用許可を得ていない場合 --->
 ```
 
 #### 1-2-2. カテゴリ & サブカテゴリの一覧
